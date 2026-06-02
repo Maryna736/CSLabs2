@@ -1,0 +1,10 @@
+# Compile of Ex2_OR.v was successful.
+vsim -t 10ns work.Ex2_OR
+# vsim -t 10ns work.Ex2_OR 
+# Loading work.Ex2_OR
+add wave sim:/Ex2_OR/*
+do C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/simulation/modelsim/Stimul.do
+do C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/simulation/modelsim/Stimul.do
+run -all
+# Break key hit 
+quit -sim

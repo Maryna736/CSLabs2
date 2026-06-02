@@ -1,0 +1,26 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1\Quartus_Labs\Kasutich_Marina_Lab4\simulation\modelsim
+vMKNF
+!i10b 1
+!s100 RYfcnD_^];PgnCWI]YI[G0
+IM;bzlCJ2>ccN@^:oH5^991
+Vb:]Y>f]Xi_G3N1hYTJQN[2
+Z1 dC:\altera\13.0sp1\Quartus_Labs\Kasutich_Marina_Lab4\simulation\modelsim
+w1774689896
+8C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v
+FC:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v
+L0 1
+Z2 OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1774689993.449000
+!s107 C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4|C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work +incdir+C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4 -O0
+n@m@k@n@f

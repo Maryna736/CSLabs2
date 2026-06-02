@@ -1,0 +1,11 @@
+vendor_name = ModelSim
+source_file = 1, C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/Ex2_OR.v
+source_file = 1, C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/DDNF.v
+source_file = 1, C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v
+source_file = 1, C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/db/Kasutich_Lab4.cbx.xml
+design_name = MKNF
+instance = comp, \f2~output , f2~output, MKNF, 1
+instance = comp, \x1~input , x1~input, MKNF, 1
+instance = comp, \x3~input , x3~input, MKNF, 1
+instance = comp, \x2~input , x2~input, MKNF, 1
+instance = comp, \f2~0 , f2~0, MKNF, 1

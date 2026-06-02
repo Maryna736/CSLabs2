@@ -1,0 +1,47 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do Kasutich_Lab4_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4 {C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module MKNF
+# 
+# Top level modules:
+# 	MKNF
+# 
+vsim +altera -do Kasutich_Lab4_run_msim_rtl_verilog.do -l msim_transcript -gui -t 10ns work.MKNF
+# vsim +altera -do Kasutich_Lab4_run_msim_rtl_verilog.do -l msim_transcript -gui -t 10ns work.MKNF 
+# Loading work.MKNF
+# do Kasutich_Lab4_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4 {C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/MKNF.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module MKNF
+# 
+# Top level modules:
+# 	MKNF
+# 
+add wave  \
+sim:/MKNF/x3 \
+sim:/MKNF/x2 \
+sim:/MKNF/x1 \
+sim:/MKNF/f2
+do C:/altera/13.0sp1/Quartus_Labs/Kasutich_Marina_Lab4/simulation/modelsim/StimulDDNF.do
+run
+run
+run
+quit -sim

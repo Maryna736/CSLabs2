@@ -1,0 +1,132 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "03/28/2026 11:25:26"
+
+// 
+// Device: Altera EP3C5F256C6 Package FBGA256
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module MKNF (
+	x1,
+	x2,
+	x3,
+	f2);
+input 	x1;
+input 	x2;
+input 	x3;
+output 	f2;
+
+// Design Ports Information
+// f2	=>  Location: PIN_L3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x2	=>  Location: PIN_L6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x3	=>  Location: PIN_J1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x1	=>  Location: PIN_K2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+// synopsys translate_off
+initial $sdf_annotate("Kasutich_Lab4_min_1200mv_0c_v_fast.sdo");
+// synopsys translate_on
+
+wire \f2~output_o ;
+wire \x1~input_o ;
+wire \x3~input_o ;
+wire \x2~input_o ;
+wire \f2~0_combout ;
+
+
+// Location: IOOBUF_X0_Y7_N2
+cycloneiii_io_obuf \f2~output (
+	.i(!\f2~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\f2~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \f2~output .bus_hold = "false";
+defparam \f2~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y8_N1
+cycloneiii_io_ibuf \x1~input (
+	.i(x1),
+	.ibar(gnd),
+	.o(\x1~input_o ));
+// synopsys translate_off
+defparam \x1~input .bus_hold = "false";
+defparam \x1~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y10_N15
+cycloneiii_io_ibuf \x3~input (
+	.i(x3),
+	.ibar(gnd),
+	.o(\x3~input_o ));
+// synopsys translate_off
+defparam \x3~input .bus_hold = "false";
+defparam \x3~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y9_N8
+cycloneiii_io_ibuf \x2~input (
+	.i(x2),
+	.ibar(gnd),
+	.o(\x2~input_o ));
+// synopsys translate_off
+defparam \x2~input .bus_hold = "false";
+defparam \x2~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y8_N0
+cycloneiii_lcell_comb \f2~0 (
+// Equation(s):
+// \f2~0_combout  = \x1~input_o  $ (((\x3~input_o ) # (\x2~input_o )))
+
+	.dataa(\x1~input_o ),
+	.datab(gnd),
+	.datac(\x3~input_o ),
+	.datad(\x2~input_o ),
+	.cin(gnd),
+	.combout(\f2~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \f2~0 .lut_mask = 16'h555A;
+defparam \f2~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign f2 = \f2~output_o ;
+
+endmodule

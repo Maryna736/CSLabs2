@@ -1,0 +1,11 @@
+|MKNF
+x1 => y1.IN0
+x1 => y2.IN0
+x1 => comb.IN0
+x2 => comb.IN1
+x2 => y2.IN1
+x3 => y3.IN1
+x3 => y1.IN1
+f2 <= f2.DB_MAX_OUTPUT_PORT_TYPE
+
+
